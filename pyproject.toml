@@ -1,0 +1,9 @@
+[project]
+name = "fde-agent-platform"
+version = "0.1.0"
+description = "Forward-deployed agent platform: RAG, MCP-style tools, grounding gate, evals, tracing"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.115", "uvicorn[standard]>=0.30", "pydantic>=2.9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
